@@ -58,11 +58,11 @@ Upscaling biological levels from individual to landscape. \
 
 **D. Lamonica**, A. Bailly, ..., M. Réjou-Méchain. BIOMASS R package version 3. In prep. \
 
-J. Chave, S. L. Davis, ..., **D. Lamonica**, ..., et al. The GEO-TREES initiative: high-accuracy reference data for satellite-derived biomass mapping. In prep. \
+J. Chave, S. L. Davis, ..., **D. Lamonica**, ..., et al. The GEO-TREES initiative: high-accuracy reference data for satellite-derived biomass mapping. Submitted to Global Change Biology. \
 
 N. Besson, P. Ploton, **D. Lamonica**, ..., P. Heuret. Beyond evergreen and deciduous: Contrasting canopy maintenance strategies in a Central African rainforest. Submitted to New Phytologist.\
 
-S. Isnard, L. Cheng-Clavel, **D. Lamonica** and Y. Pillon. Does metal (Ni and Mn) hyperaccumulation shift plant position along the leaf economics spectrum? Submitted to *Environmental and Experimental Botany*, [preprint.](http://dx.doi.org/10.2139/ssrn.7360181) \
+S. Isnard, L. Cheng-Clavel, **D. Lamonica** and Y. Pillon. Does metal (Ni and Mn) hyperaccumulation shift plant position along the leaf economics spectrum? *Environmental and Experimental Botany*, [**2026**.](https://doi.org/10.1016/j.envexpbot.2026.106517) \
 
 J. Engel, D. Sabatier, ..., **D. Lamonica**, ..., et al. Thirty-two years of inventory data (1986-2018) from the GUYADIV forest plot network in French Guiana, covering 100 ha and 90,000 trees. *Annals of Forest Science*, [**2026**.](https://doi.org/10.1186/s13595-026-01367-1) \
 
